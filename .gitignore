@@ -1,0 +1,37 @@
+# Liste blanche : seuls les fichiers finaux sont suivis. Le reste du dossier
+# (essais, sauvegardes, anciennes versions) reste sur le disque, hors du depot.
+*
+!/.gitignore
+!/README.md
+!/docs/
+!/docs/*.png
+!/stl/
+!/stl/*.stl
+
+# Plan et assemblage
+!/Mors.pdf
+!/Mors.dwg
+!/Mors.iam
+!/Mors.ipn
+
+# Pieces de l'assemblage
+!/arm.ipt
+!/Barre d'entrainement.ipt
+!/barre dentrainemen.iam
+!/Mors_TPU.ipt
+!/Palier.ipt
+!/porte_rail - Copie - Copie.ipt
+!/rail.ipt
+!/support_cam_piloté.ipt
+
+# Composants (servo, camera, adaptateur)
+!/MG996R Motor/
+!/MG996R Motor/*.ipt
+!/MG996R Servo Motor/
+!/MG996R Servo Motor/*.ipt
+!/Innomaker-U20CAM-1080P-1 v1/
+!/Innomaker-U20CAM-1080P-1 v1/*.ipt
+!/Innomaker-U20CAM-1080P-1 v1/*.iam
+!/ImageToStl.com_unitree-g1-openarm-adapter/
+!/ImageToStl.com_unitree-g1-openarm-adapter/unitree-g1-openarm-adapter/
+!/ImageToStl.com_unitree-g1-openarm-adapter/unitree-g1-openarm-adapter/*.ipt
